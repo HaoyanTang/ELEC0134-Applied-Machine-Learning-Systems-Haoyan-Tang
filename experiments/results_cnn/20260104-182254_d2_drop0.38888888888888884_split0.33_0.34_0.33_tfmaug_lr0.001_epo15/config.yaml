@@ -1,0 +1,9 @@
+lr: 0.001
+epo: 15
+depth: 2
+splits:
+- 0.33
+- 0.34
+- 0.33
+dropout: 0.38888888888888884
+transform: aug

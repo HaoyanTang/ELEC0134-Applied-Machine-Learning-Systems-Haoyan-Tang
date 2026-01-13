@@ -1,0 +1,9 @@
+lr: 0.001
+epo: 15
+depth: 6
+splits:
+- 0.6
+- 0.3
+- 0.1
+dropout: 0.38888888888888884
+transform: st

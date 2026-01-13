@@ -1,0 +1,9 @@
+numpy
+medmnist
+scikit-learn
+pandas
+scikit-image
+matplotlib
+torch
+torchvision
+pyyaml
