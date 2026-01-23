@@ -12,6 +12,7 @@ The project follows a reproducible workflow:
 5) Run final **test** and report metrics (Accuracy / Precision / Recall / F1)
 
 ## 1. Project Structure
+```
 AMLS_25_26_SN25080867/
 ├── main.py
 ├── README.md
@@ -26,7 +27,7 @@ AMLS_25_26_SN25080867/
 │ ├── src/
 │ └── ...
 └── Datasets/
-
+```
 ## 2. Environment Setup
 The project requires conda to set virtual environment for recurrence. 
 Make sure the root file is AMLS_25_26_SN25080867 before installing the environment.
