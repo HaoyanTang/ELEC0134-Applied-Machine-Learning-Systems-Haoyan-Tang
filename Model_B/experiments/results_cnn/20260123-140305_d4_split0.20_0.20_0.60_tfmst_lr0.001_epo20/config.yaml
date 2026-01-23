@@ -1,0 +1,8 @@
+lr: 0.001
+epo: 20
+depth: 4
+splits:
+- 0.2
+- 0.2
+- 0.6
+transform: st
